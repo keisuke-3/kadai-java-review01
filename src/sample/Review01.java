@@ -6,7 +6,7 @@ public class Review01 {
         // TODO 自動生成されたメソッド・スタブ
         float zeiritu = 10;
         //税率
-        float kakaku = 1380;
+        float kakaku = 1470;
         //商品価格
         float syouhizei = tax(zeiritu, kakaku);
         //消費税額
